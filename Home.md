@@ -1,5 +1,5 @@
 Welcome to the mywebclass-simulation wiki!
-DEFINE ACCEPTANCE CRITERIA:
+# DEFINE ACCEPTANCE CRITERIA:
 	As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations
 
 1.	The website owner can access the legal requirements for their website through a dedicated section on the website and can easily understand the information provided.
